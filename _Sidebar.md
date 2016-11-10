@@ -1,1 +1,1 @@
-[[Browser Compatibility|browser-compatibility.org]]
+[[Browser Compatibility|browser-compatibility]]
