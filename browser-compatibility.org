@@ -1,0 +1,7 @@
+* Browser compatibility
+
+** Chrome
+
+** Firefox
+
+** Safari
