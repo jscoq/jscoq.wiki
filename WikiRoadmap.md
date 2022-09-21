@@ -6,8 +6,10 @@ Plus some items for Coq. Should we turn this into Github projects / issues?
 
 - Multiple files:
   two kinds of objects in the FS
+
   + "cached" objects, living in `/lib`, they come from `.coq-pkg` files and are `.vo` files, OCaml plugins, META files, etc...
-  + "live" objects, living in `/wiki`, they are stored in `git`, and editable by the user. For now the serialization format is MysT markdown, as to 
+  + "live" objects, living in `/wiki`, they are stored in `git`, and editable by the user. For now the serialization format is MysT markdown, but we could make this configurable for people preferring the git content to be latex for example (also Curvenote supports docx)
+
   A question is where to store cached stuff for the live objects.
 - Git support https://github.com/isomorphic-git/isomorphic-git should get us running, they even provide a free proxy.
 - Compilation. Two APIs:
